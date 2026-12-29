@@ -1,4 +1,4 @@
-playwright==1.57.0
+playwright
 pytest==9.0.2
 pytest-playwright==0.7.2
 pytest-base-url==2.1.0
