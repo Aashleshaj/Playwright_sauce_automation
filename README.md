@@ -34,13 +34,15 @@ Playwright_sauce_automation/
 └── README.md                     # Project documentation
 ```
 
-Command to run
-pytest .\tests\login_sauce.py
+### Command to run
+* pytest .\tests\login_sauce.py
 
-To save report in report folder while running file
+* To save report in report folder while running file
+```
 pytest --html=reports/report.html .\tests\login_sauce.py
+```
 
-🐳 Running with Docker
+* 🐳 Running with Docker
 To build and run your tests inside an isolated Docker container:
 
 ```bash
