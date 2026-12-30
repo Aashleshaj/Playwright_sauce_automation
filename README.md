@@ -109,11 +109,11 @@ Follow below steps to run healor agent<br>
 
 Execute a self-healing cycle on the automation suite:
 
-1. **Execute Tests:** Run the test suite using `test_run` to identify any failing tests or broken assertions.
-2. **Investigate & Debug:** For each failing test, run `test_debug` and analyze the browser snapshot to inspect changed UI elements, updated locators, or timing issues.
-3. **Remediate via POM:** 
+**1. Execute Tests:** Run the test suite using `test_run` to identify any failing tests or broken assertions.
+**2. Investigate & Debug:** For each failing test, run `test_debug` and analyze the browser snapshot to inspect changed UI elements, updated locators, or timing issues.
+**3. Remediate via POM:** 
    - Locate the underlying issue (e.g., changed DOM selectors or broken page actions).
    - Update the corresponding Page Object class in the `pages/` folder. Do NOT hardcode raw locators directly inside the test files.
    - Ensure updated locators are resilient and maintainable.
-4. **Re-verify:** Re-run the modified tests to ensure they pass cleanly without breaking any existing page methods.
-5. **Summary Report:** Provide a brief summary of the root causes identified, the specific POM/test files updated, and the final test results.
+**4. Re-verify:** Re-run the modified tests to ensure they pass cleanly without breaking any existing page methods.
+**5. Summary Report:** Provide a brief summary of the root causes identified, the specific POM/test files updated, and the final test results.
