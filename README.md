@@ -32,6 +32,7 @@ Playwright_sauce_automation/
 ├── .gitignore                    # Ignored files for version control
 ├── *.agent.md                    # Local MCP Agent prompts (Planner, Generator, Healer)
 └── README.md                     # Project documentation
+
 ```
 
 ### Command to run
